@@ -1,6 +1,6 @@
 # anime-voice-collector: online demo
 
-The files that run the online demo of [anime-voice-collector](https://github.com/raindrops0/anime-voice-collector): two short made-up Japanese episodes, already processed, that every visitor labels in their own copy. Adding episodes and exporting are turned off. This folder is made by [scripts/demo/make_deploy.py](https://github.com/raindrops0/anime-voice-collector/blob/main/scripts/demo/make_deploy.py); do not edit it by hand.
+The files that run the online demo of [anime-voice-collector](https://github.com/RainZL0/anime-voice-collector): two short made-up Japanese episodes, already processed, that every visitor labels in their own copy. Adding episodes and exporting are turned off. This folder is made by [scripts/demo/make_deploy.py](https://github.com/RainZL0/anime-voice-collector/blob/main/scripts/demo/make_deploy.py); do not edit it by hand.
 
 - `Dockerfile`: the server, without torch, for a host with 512 MB of memory.
 - `template/`: the demo workspace.

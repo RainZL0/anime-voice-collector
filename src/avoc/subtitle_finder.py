@@ -35,7 +35,7 @@ from typing import Any
 from avoc.batch import SUBTITLE_SUFFIXES, VIDEO_SUFFIXES, episode_number
 from avoc.language import say
 
-USER_AGENT = "anime-voice-collector/0.2 (+https://github.com/raindrops0/anime-voice-collector)"
+USER_AGENT = "anime-voice-collector/0.2 (+https://github.com/RainZL0/anime-voice-collector)"
 HTTP_TIMEOUT = 12
 MAX_DOWNLOAD_BYTES = 20 * 1024 * 1024
 MAX_BATCH_EXTRACT_BYTES = 50 * 1024 * 1024
