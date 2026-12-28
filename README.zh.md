@@ -6,7 +6,7 @@
 
 **把整集动画变成一个角色的干净语音数据集，可以直接训练 GPT-SoVITS 或 RVC。<br>标出几句台词，剩下的它帮你分。**
 
-[![CI](https://github.com/raindrops0/anime-voice-collector/actions/workflows/ci.yml/badge.svg)](https://github.com/raindrops0/anime-voice-collector/actions/workflows/ci.yml)
+[![CI](https://github.com/RainZL0/anime-voice-collector/actions/workflows/ci.yml/badge.svg)](https://github.com/RainZL0/anime-voice-collector/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![平台：Windows · Linux/macOS 未测试](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%C2%B7%20Linux%2FmacOS%20%E6%9C%AA%E6%B5%8B%E8%AF%95-0078D6.svg)](#支持的平台)
@@ -56,12 +56,12 @@
 
 需要 Windows；添加剧集时需要 NVIDIA 显卡。没有显卡？[在 Google Colab 的免费 GPU 上添加剧集](docs/guide/install.zh.md#没有-nvidia-显卡)，再在自己电脑上标注；只用 CPU 的话，一集可能要几个小时。
 
-**最简单的办法：** 在 [Releases 页面](https://github.com/raindrops0/anime-voice-collector/releases/latest)下载 `anime-voice-collector-…-windows.zip`，解压到短一点的路径，比如 `D:\avoc`，双击 `start.bat`。第一次启动要下载约 5 GB，都放在这个文件夹里。下文要运行 `uv run …` 的地方，在 `terminal.bat` 打开的窗口里运行。
+**最简单的办法：** 在 [Releases 页面](https://github.com/RainZL0/anime-voice-collector/releases/latest)下载 `anime-voice-collector-…-windows.zip`，解压到短一点的路径，比如 `D:\avoc`，双击 `start.bat`。第一次启动要下载约 5 GB，都放在这个文件夹里。下文要运行 `uv run …` 的地方，在 `terminal.bat` 打开的窗口里运行。
 
 **用 git：** 先装 [uv](https://docs.astral.sh/uv/)（它会自动装好合适的 Python），然后：
 
 ```bash
-git clone https://github.com/raindrops0/anime-voice-collector.git
+git clone https://github.com/RainZL0/anime-voice-collector.git
 cd anime-voice-collector
 uv sync --locked
 ```

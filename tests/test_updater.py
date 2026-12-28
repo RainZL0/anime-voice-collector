@@ -67,7 +67,7 @@ def test_detect_install_mode(tmp_path: Path) -> None:
 
 def test_candidate_urls_mirror_modes(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.delenv("AVOC_UPDATE_MIRROR", raising=False)
-    gh = "https://github.com/raindrops0/anime-voice-collector/releases/latest/download/latest.json"
+    gh = "https://github.com/RainZL0/anime-voice-collector/releases/latest/download/latest.json"
 
     auto_urls = [u for u, _ in _candidate_urls(gh, "auto")]
     assert auto_urls[0] == gh
@@ -79,7 +79,7 @@ def test_candidate_urls_mirror_modes(monkeypatch: pytest.MonkeyPatch) -> None:
     custom_urls = [u for u, _ in _candidate_urls(gh, "https://mirror.example.com/")]
     assert custom_urls == [f"https://mirror.example.com/{gh}", gh]
 
-    api = "https://api.github.com/repos/raindrops0/anime-voice-collector/releases"
+    api = "https://api.github.com/repos/RainZL0/anime-voice-collector/releases"
     assert [u for u, _ in _candidate_urls(api, "auto")] == [api]
 
 
@@ -91,10 +91,10 @@ def test_fetch_latest_release_stable_and_prerelease(monkeypatch: pytest.MonkeyPa
                 "tag": "v0.3.0",
                 "prerelease": False,
                 "published_at": "2026-12-11T00:00:00Z",
-                "zip_url": "https://github.com/raindrops0/anime-voice-collector/releases/download/v0.3.0/anime-voice-collector-v0.3.0-windows.zip",
+                "zip_url": "https://github.com/RainZL0/anime-voice-collector/releases/download/v0.3.0/anime-voice-collector-v0.3.0-windows.zip",
                 "zip_sha256": "abc123",
                 "zip_size": 1000,
-                "release_url": "https://github.com/raindrops0/anime-voice-collector/releases/tag/v0.3.0",
+                "release_url": "https://github.com/RainZL0/anime-voice-collector/releases/tag/v0.3.0",
                 "notes_zh": "中文日志",
                 "notes_en": "English notes",
             }
@@ -105,12 +105,12 @@ def test_fetch_latest_release_stable_and_prerelease(monkeypatch: pytest.MonkeyPa
                     "prerelease": True,
                     "draft": False,
                     "published_at": "2026-12-12T00:00:00Z",
-                    "html_url": "https://github.com/raindrops0/anime-voice-collector/releases/tag/v0.3.1rc1",
+                    "html_url": "https://github.com/RainZL0/anime-voice-collector/releases/tag/v0.3.1rc1",
                     "body": "Pre-release notes",
                     "assets": [
                         {
                             "name": "anime-voice-collector-v0.3.1rc1-windows.zip",
-                            "browser_download_url": "https://github.com/raindrops0/anime-voice-collector/releases/download/v0.3.1rc1/anime-voice-collector-v0.3.1rc1-windows.zip",
+                            "browser_download_url": "https://github.com/RainZL0/anime-voice-collector/releases/download/v0.3.1rc1/anime-voice-collector-v0.3.1rc1-windows.zip",
                             "size": 2000,
                             "digest": "sha256:deadbeef",
                         }
@@ -215,10 +215,10 @@ def test_update_manager_settings_and_guards(
         tag="v0.9.0",
         prerelease=False,
         published_at="2026-12-12T00:00:00Z",
-        zip_url="https://github.com/raindrops0/anime-voice-collector/releases/download/v0.9.0/a.zip",
+        zip_url="https://github.com/RainZL0/anime-voice-collector/releases/download/v0.9.0/a.zip",
         zip_sha256="0" * 64,
         zip_size=1234,
-        release_url="https://github.com/raindrops0/anime-voice-collector/releases/tag/v0.9.0",
+        release_url="https://github.com/RainZL0/anime-voice-collector/releases/tag/v0.9.0",
         notes_zh="更新说明",
         notes_en="Release notes",
     )
@@ -273,10 +273,10 @@ def test_update_api_routes_and_demo_guard(tmp_path: Path, monkeypatch: pytest.Mo
         tag="v0.9.0",
         prerelease=True,
         published_at="2026-12-12T00:00:00Z",
-        zip_url="https://github.com/raindrops0/anime-voice-collector/releases/download/v0.9.0/a.zip",
+        zip_url="https://github.com/RainZL0/anime-voice-collector/releases/download/v0.9.0/a.zip",
         zip_sha256="0" * 64,
         zip_size=1234,
-        release_url="https://github.com/raindrops0/anime-voice-collector/releases/tag/v0.9.0",
+        release_url="https://github.com/RainZL0/anime-voice-collector/releases/tag/v0.9.0",
         notes_zh="预发布",
         notes_en="Pre-release",
     )

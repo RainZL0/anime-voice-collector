@@ -16,7 +16,7 @@ param(
     # Mark this build as a pre-release in latest.json.
     [switch]$Prerelease,
     # GitHub repository slug used to build download URLs in latest.json.
-    [string]$Repo = 'raindrops0/anime-voice-collector',
+    [string]$Repo = 'RainZL0/anime-voice-collector',
     # uv.exe to ship; if omitted, the uv on PATH.
     [string]$Uv = (Get-Command uv -ErrorAction Stop).Source,
     [string]$Out = 'dist'

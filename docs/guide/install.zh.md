@@ -8,7 +8,7 @@
 
 ## Windows 下载包（最简单）
 
-1. 在 [Releases 页面](https://github.com/raindrops0/anime-voice-collector/releases/latest)下载 `anime-voice-collector-…-windows.zip`，大约 16 MB。里面有项目本身、`uv.exe`，以及两个双击就能用的文件。
+1. 在 [Releases 页面](https://github.com/RainZL0/anime-voice-collector/releases/latest)下载 `anime-voice-collector-…-windows.zip`，大约 16 MB。里面有项目本身、`uv.exe`，以及两个双击就能用的文件。
 2. 解压到短一点的路径，比如 `D:\avoc`。Windows 不接受超过 260 个字符的文件路径，而依赖库本身就要占掉大约 170 个。
 3. 双击 `start.bat`。第一次启动会下载 Python 和依赖库，大约 5 GB；之后启动只要几秒。用的时候别关它的窗口。
 
@@ -30,7 +30,7 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 新开一个终端窗口（这样才能找到 uv），然后：
 
 ```powershell
-git clone https://github.com/raindrops0/anime-voice-collector.git
+git clone https://github.com/RainZL0/anime-voice-collector.git
 cd anime-voice-collector
 uv sync --locked
 uv run avoc doctor
@@ -62,4 +62,4 @@ uv run avoc doctor
 
 ## 没有 NVIDIA 显卡
 
-只有加入剧集需要显卡。[这个笔记本](https://colab.research.google.com/github/raindrops0/anime-voice-collector/blob/main/scripts/colab/add_episodes.ipynb)（英文）用 Google Colab 免费的显卡（T4）处理你 Google Drive 里一个文件夹中的剧集，第一格写了什么文件传到哪里，以及 Google 请求访问你的 Drive 时要怎么允许（权限窗口里的选项要全部勾上）。做完后把工作区文件夹下载下来，在这里用 `avoc app` 打开。只要视频和字幕在工作区里面，工作区就能搬到另一台电脑上用，笔记本就把它们放在 `input/` 里。笔记本运行的是 [add_all.py](../../scripts/colab/add_all.py)。
+只有加入剧集需要显卡。[这个笔记本](https://colab.research.google.com/github/RainZL0/anime-voice-collector/blob/main/scripts/colab/add_episodes.ipynb)（英文）用 Google Colab 免费的显卡（T4）处理你 Google Drive 里一个文件夹中的剧集，第一格写了什么文件传到哪里，以及 Google 请求访问你的 Drive 时要怎么允许（权限窗口里的选项要全部勾上）。做完后把工作区文件夹下载下来，在这里用 `avoc app` 打开。只要视频和字幕在工作区里面，工作区就能搬到另一台电脑上用，笔记本就把它们放在 `input/` 里。笔记本运行的是 [add_all.py](../../scripts/colab/add_all.py)。

@@ -8,7 +8,7 @@ You need Windows. An NVIDIA graphics card is strongly recommended; without one, 
 
 ## The Windows download (easiest)
 
-1. Download `anime-voice-collector-…-windows.zip` from the [Releases page](https://github.com/raindrops0/anime-voice-collector/releases/latest), about 16 MB. It holds the project, `uv.exe`, and two files to double-click.
+1. Download `anime-voice-collector-…-windows.zip` from the [Releases page](https://github.com/RainZL0/anime-voice-collector/releases/latest), about 16 MB. It holds the project, `uv.exe`, and two files to double-click.
 2. Unzip it to a short path such as `D:\avoc`. Windows refuses file paths longer than 260 characters, and the libraries already use about 170 of them.
 3. Double-click `start.bat`. The first start downloads Python and the libraries, about 5 GB; later starts take a few seconds. Keep its window open while you use the app.
 
@@ -30,7 +30,7 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 Open a new terminal, so it finds uv, then:
 
 ```powershell
-git clone https://github.com/raindrops0/anime-voice-collector.git
+git clone https://github.com/RainZL0/anime-voice-collector.git
 cd anime-voice-collector
 uv sync --locked
 uv run avoc doctor
@@ -62,4 +62,4 @@ The subtitle offset is how many seconds the subtitle times are off from the soun
 
 ## Without an NVIDIA graphics card
 
-Only adding episodes needs the graphics card. [This notebook](https://colab.research.google.com/github/raindrops0/anime-voice-collector/blob/main/scripts/colab/add_episodes.ipynb) adds them on Google Colab's free GPU (a T4) from a folder in your Google Drive; its first cell says what to upload where, and what to allow when Google asks for access to your Drive. Afterwards, download the workspace folder and open it with `avoc app` here. A workspace can be moved to another computer as long as the videos and subtitles are inside it, as the notebook keeps them in `input/`. The notebook runs [add_all.py](../../scripts/colab/add_all.py).
+Only adding episodes needs the graphics card. [This notebook](https://colab.research.google.com/github/RainZL0/anime-voice-collector/blob/main/scripts/colab/add_episodes.ipynb) adds them on Google Colab's free GPU (a T4) from a folder in your Google Drive; its first cell says what to upload where, and what to allow when Google asks for access to your Drive. Afterwards, download the workspace folder and open it with `avoc app` here. A workspace can be moved to another computer as long as the videos and subtitles are inside it, as the notebook keeps them in `input/`. The notebook runs [add_all.py](../../scripts/colab/add_all.py).

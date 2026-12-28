@@ -1605,7 +1605,7 @@ export function App() {
           )}{" "}
           <a
             className="underline underline-offset-2"
-            href="https://github.com/raindrops0/anime-voice-collector"
+            href="https://github.com/RainZL0/anime-voice-collector"
             target="_blank"
             rel="noreferrer"
           >

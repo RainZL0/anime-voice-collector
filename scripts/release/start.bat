@@ -49,6 +49,6 @@ goto run
 echo.
 echo It stopped with an error; see the lines above. Run terminal.bat, then "uv run avoc doctor",
 echo and include its output when you report the problem:
-echo https://github.com/raindrops0/anime-voice-collector/issues
+echo https://github.com/RainZL0/anime-voice-collector/issues
 pause
 exit /b 1

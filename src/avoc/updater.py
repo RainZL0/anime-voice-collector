@@ -34,7 +34,7 @@ from typing import Any, Literal
 from avoc import __version__
 from avoc.language import say
 
-REPO = "raindrops0/anime-voice-collector"
+REPO = "RainZL0/anime-voice-collector"
 EXIT_UPDATE = 42
 """Exit code returned by `avoc app` to tell `start.bat` to apply a staged update and restart."""
 
