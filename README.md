@@ -6,7 +6,7 @@
 
 **Turn anime episodes into a clean voice dataset of one character, ready for GPT-SoVITS or RVC.<br>Label a few lines to start sorting the rest.**
 
-[![CI](https://github.com/raindrops0/anime-voice-collector/actions/workflows/ci.yml/badge.svg)](https://github.com/raindrops0/anime-voice-collector/actions/workflows/ci.yml)
+[![CI](https://github.com/RainZL0/anime-voice-collector/actions/workflows/ci.yml/badge.svg)](https://github.com/RainZL0/anime-voice-collector/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![Platform: Windows · Linux/macOS untested](https://img.shields.io/badge/platform-Windows%20%C2%B7%20Linux%2FmacOS%20untested-0078D6.svg)](#platforms)
@@ -56,12 +56,12 @@ Here you label a few lines while watching the scene. A small model learns your c
 
 You need Windows and, for adding episodes, an NVIDIA graphics card. No card? [Add the episodes on Google Colab's free GPU](docs/guide/install.md#without-an-nvidia-graphics-card) and label on your own computer; on the CPU alone, one episode can take hours.
 
-**The easy way:** download `anime-voice-collector-…-windows.zip` from the [Releases page](https://github.com/raindrops0/anime-voice-collector/releases/latest), unzip it to a short path such as `D:\avoc`, and double-click `start.bat`. The first start downloads about 5 GB, all kept in that folder. Where this page says `uv run …`, run it in the window `terminal.bat` opens.
+**The easy way:** download `anime-voice-collector-…-windows.zip` from the [Releases page](https://github.com/RainZL0/anime-voice-collector/releases/latest), unzip it to a short path such as `D:\avoc`, and double-click `start.bat`. The first start downloads about 5 GB, all kept in that folder. Where this page says `uv run …`, run it in the window `terminal.bat` opens.
 
 **With git:** install [uv](https://docs.astral.sh/uv/) (it brings the right Python), then:
 
 ```bash
-git clone https://github.com/raindrops0/anime-voice-collector.git
+git clone https://github.com/RainZL0/anime-voice-collector.git
 cd anime-voice-collector
 uv sync --locked
 ```
